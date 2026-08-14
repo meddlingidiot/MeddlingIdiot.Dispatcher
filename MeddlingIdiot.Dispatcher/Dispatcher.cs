@@ -2,7 +2,7 @@
 
 namespace MeddlingIdiot.Dispatcher;
 
-public interface IDispatcher : ISender { }
+public interface IDispatcher : ISender {  }
 
 public class Dispatcher(IServiceProvider _serviceProvider) : IDispatcher
 {
